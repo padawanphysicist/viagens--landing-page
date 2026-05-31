@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripMe - Sua Próxima Aventura Começa Aqui</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode">
+
+    <!-- Barra de Acessibilidade (Incremental) -->
+    <div class="accessibility-bar" role="complementary" aria-label="Ferramentas de acessibilidade">
+        <button onclick="changeFontSize(1)" aria-label="Aumentar Fonte">Aumentar Fonte +</button>
+        <button onclick="changeFontSize(-1)" aria-label="Diminuir Fonte">Diminuir Fonte -</button>
+        <button onclick="toggleContrast()" aria-label="Alto Contraste">Alto Contraste</button>
+    </div>
+
+    <header>
+        <nav id="navbar">
+            <div class="logo">TripMe</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#tripme">TripMe</a></li>
+                <li><a href="#meetus">Nos Encontre</a></li>
+                <li><a href="#advice">Conselhos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="home">
+        <!-- Requisito 1.1, 1.2 e 1.3: Banner com imagem de fundo e texto overlay -->
+        <section class="banner" role="img" aria-label="Vilarejo europeu pitoresco ao entardecer">
+            <div class="overlay">
+                <h1>Descubra o Charme da Europa</h1>
+                <p>Explore vilarejos remotos e viva experiências inesquecíveis.</p>
+                <a href="#tripme" class="btn-cta">Saiba Mais</a>
+            </div>
+        </section>
+
+        <!-- Requisito 3: Seção TripMe -->
+        <section id="tripme" class="content-section">
+            <div class="container">
+                <h2>TripMe</h2>
+                <p>A TripMe é especializada em roteiros personalizados para quem busca fugir do óbvio. Nossa missão é conectar viajantes a destinos autênticos, como os pequenos vilarejos europeus que parecem ter saído de contos de fadas.</p>
+                
+                <div class="cards">
+                    <article class="card">
+                        <h3>Roteiros Exclusivos</h3>
+                        <p>Planejamento detalhado para cada dia da sua viagem.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Destinos Remotos</h3>
+                        <p>Lugares pouco explorados com belezas naturais únicas.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Suporte 24h</h3>
+                        <p>Estamos com você em cada passo da sua jornada.</p>
+                    </article>
+                </div>
+                <!-- Requisito 2.3: Navegação de volta ao topo -->
+                <a href="#navbar" class="back-to-top">Voltar ao Topo</a>
+            </div>
+        </section>
+
+        <!-- Requisito 3: Seção MeetUs (Nos Encontre) -->
+        <section id="meetus" class="content-section alt-bg">
+            <div class="container">
+                <h2>Nos Encontre</h2>
+                <p>Estamos localizados no coração da cidade, prontos para planejar sua próxima aventura. Venha tomar um café conosco!</p>
+                <div class="contact-info">
+                    <p><strong>Endereço:</strong> Rua das Viagens, 123 - Centro</p>
+                    <p><strong>Telefone:</strong> (11) 9999-9999</p>
+                    <p><strong>E-mail:</strong> contato@tripme.com.br</p>
+                </div>
+                <a href="#navbar" class="back-to-top">Voltar ao Topo</a>
+            </div>
+        </section>
+
+        <!-- Requisito 3: Seção Advice (Conselhos) -->
+        <section id="advice" class="content-section">
+            <div class="container">
+                <h2>Conselhos</h2>
+                <div class="advice-grid">
+                    <article class="advice-item">
+                        <h3>1. Planeje com Antecedência</h3>
+                        <p>Para visitar vilarejos menores, o transporte pode ser limitado. Reserve carros ou passagens de trem com antecedência.</p>
+                    </article>
+                    <article class="advice-item">
+                        <h3>2. Respeite a Cultura Local</h3>
+                        <p>Muitos desses lugares mantêm tradições seculares. Seja um turista consciente e respeitoso.</p>
+                    </article>
+                    <article class="advice-item">
+                        <h3>3. Melhor Época para Visitar</h3>
+                        <p>A primavera e o outono oferecem climas amenos e paisagens deslumbrantes sem as multidões do verão.</p>
+                    </article>
+                </div>
+                <a href="#navbar" class="back-to-top">Voltar ao Topo</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TripMe Agência de Viagens. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
